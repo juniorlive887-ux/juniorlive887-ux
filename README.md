@@ -31,7 +31,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em construi
 - **[Estudos — Lógica e Estruturas de Dados em Python](https://github.com/juniorlive887-ux/Estudos)**: implementações de algoritmos clássicos (busca linear/binária, Bubble Sort, Merge Sort), estruturas lineares (`Pilha`, `Fila`, `ListaEncadeada`) e suíte de testes com `unittest`.
 - **[Algoritmos e Estruturas de Dados Avançados em Python](https://github.com/juniorlive887-ux/ads-algoritmos-python)**: divisão e conquista (`QuickSort`, `QuickSelect`), Tabela Hash com encadeamento, Árvore Binária de Busca (BST) e Grafos (`BFS`, `DFS` e menor caminho) com testes em `unittest`.
 - **[API REST de Tarefas em Python + SQLite](https://github.com/juniorlive887-ux/ads-tarefas-api-python)**: API RESTful feita apenas com a biblioteca padrão (`http.server`, `sqlite3`, `json`), CRUD completo de tarefas e testes de integração HTTP com `unittest`.
-- **[Estudos de Python e MySQL](https://github.com/juniorlive887-ux/SQLite-repository)**: modelagem relacional (`InnoDB`, chaves estrangeiras, índices), scripts SQL (`JOIN`, `GROUP BY`/`HAVING`, CTEs, `VIEW`), consultas parametrizadas com `mysql-connector-python`, transações com `FOR UPDATE` e testes offline com `unittest`.
+- **[Estudos de Python e MySQL](https://github.com/juniorlive887-ux/ads-mysql-python)**: modelagem relacional (`InnoDB`, chaves estrangeiras, índices), scripts SQL (`JOIN`, `GROUP BY`/`HAVING`, CTEs, `VIEW`), consultas parametrizadas com `mysql-connector-python`, transações com `FOR UPDATE` e testes offline com `unittest`.
 
 ### 📫 Contato
 
@@ -67,7 +67,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em construi
 - **[Studies — Logic & Data Structures in Python](https://github.com/juniorlive887-ux/Estudos)**: classic algorithms (linear/binary search, Bubble Sort, Merge Sort), linear data structures (`Stack`, `Queue`, `LinkedList`), and `unittest` test suite.
 - **[Intermediate & Advanced Algorithms in Python](https://github.com/juniorlive887-ux/ads-algoritmos-python)**: divide and conquer (`QuickSort`, `QuickSelect`), Hash Table with chaining, Binary Search Tree (BST), and Graphs (`BFS`, `DFS`, and shortest path) tested with `unittest`.
 - **[Task Manager REST API in Python + SQLite](https://github.com/juniorlive887-ux/ads-tarefas-api-python)**: RESTful API built using only the Python standard library (`http.server`, `sqlite3`, `json`), full CRUD endpoints, and HTTP end-to-end tests with `unittest`.
-- **[Python & MySQL Studies](https://github.com/juniorlive887-ux/SQLite-repository)**: relational modeling (`InnoDB`, foreign keys, indexes), SQL study scripts (`JOIN`, `GROUP BY`/`HAVING`, CTEs, `VIEW`), parameterized queries with `mysql-connector-python`, `FOR UPDATE` transactions, and offline `unittest` coverage.
+- **[Python & MySQL Studies](https://github.com/juniorlive887-ux/ads-mysql-python)**: relational modeling (`InnoDB`, foreign keys, indexes), SQL study scripts (`JOIN`, `GROUP BY`/`HAVING`, CTEs, `VIEW`), parameterized queries with `mysql-connector-python`, `FOR UPDATE` transactions, and offline `unittest` coverage.
 
 ### 📫 Contact
 
