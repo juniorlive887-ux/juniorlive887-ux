@@ -6,7 +6,7 @@
 
 <a id="pt-br"></a>
 
-# Olá! Eu sou o Edson (`ed.dev`) 👋
+# Olá! Eu sou o Edson Jr(`ed.dev`) 👋
 
 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em construir uma base sólida em lógica de programação, estruturas de dados, bancos de dados relacionais, APIs e boas práticas de código.
 
@@ -42,7 +42,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em construi
 
 <a id="en-us"></a>
 
-# Hi! I'm Edson (`ed.dev`) 👋
+# Hi! I'm Edson Jr (`ed.dev`) 👋
 
 **Systems Analysis and Development (ADS)** student focused on building a solid foundation in programming logic, data structures, relational databases, APIs, and clean code practices.
 
